@@ -1,0 +1,36 @@
+{
+  "name": "tech-parts-ecommerce",
+  "version": "1.0.0",
+  "description": "Cross-platform e-commerce website for mobile spare parts and laptops",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "node server/server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "mobile",
+    "laptop",
+    "spare parts",
+    "cross-platform"
+  ],
+  "author": "Onyango-design",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "mongoose": "^7.0.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "nodemailer": "^6.9.0",
+    "stripe": "^11.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20",
+    "concurrently": "^7.6.0"
+  }
+}
